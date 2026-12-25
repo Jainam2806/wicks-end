@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Wick's End</title>
+<meta name="claude:search" content="Wick's End is an original shedding card game to play on a phone against computer rivals or by passing the phone round. Pick one of seven modes, from a classic matching race to a two-sided deck, harsh penalties, dares and bluffing, and one of seven illustrated worlds. Cards move on a lit 3D table. Similar in genre to crazy eights and other match-the-card party games.">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0f1d1a">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Wick's End">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-180.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="home">
+<canvas id="gl" aria-hidden="true"></canvas>
+<div id="shade"></div>
+<p id="live" class="sr" aria-live="polite"></p>
+
+<header id="title"><h1>Wick's End</h1><p id="mood">Lighting the candles</p></header>
+
+<section id="sheet" aria-label="Set up a game" hidden>
+  <div id="modes" role="radiogroup" aria-label="Mode"></div>
+  <h2>World</h2>
+  <div id="themes" role="radiogroup" aria-label="World"></div>
+  <div class="rows">
+    <div class="row"><span id="l-who">Play</span><div class="seg" id="who" role="radiogroup" aria-labelledby="l-who"></div></div>
+    <div class="row"><span id="l-n">Rivals</span><div class="seg" id="num" role="radiogroup" aria-labelledby="l-n"></div></div>
+    <div class="row" id="r-lvl"><span id="l-lvl">Skill</span><div class="seg" id="lvl" role="radiogroup" aria-labelledby="l-lvl"></div></div>
+    <p id="lvl-note"></p>
+  </div>
+  <div class="cta"><button id="resume" class="ghost" hidden>Resume</button><button id="start" class="main">Deal me in</button></div>
+  <div class="links"><button id="b-rules">How to play</button><button id="b-set">Settings</button></div>
+</section>
+
+<section id="hud" aria-label="Game" hidden>
+  <button id="b-menu" class="round" aria-label="Pause"><svg viewBox="0 0 24 24"><path d="M7 5v14M17 5v14"/></svg></button>
+  <div id="suit" aria-live="off"></div>
+  <div id="seats"></div>
+  <div id="drift" hidden></div>
+  <div id="toast" role="status"></div>
+  <div id="bar"></div>
+  <div id="a11y" class="sr" role="group" aria-label="Your hand"></div>
+</section>
+
+<div id="modal" hidden><div id="card" role="dialog" aria-modal="true" tabindex="-1"></div></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
